@@ -1,4 +1,3 @@
-Welcome to the rnv wiki!
+## RVM  -  Relax NG Compact Syntax validator
 
-## Download MS Windows binaries
-TBD 7.1.11
+[Download Binaries](Download)
